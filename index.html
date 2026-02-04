@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio website showcasing projects, skills, and contact information."
+    />
+    <title>Frontend Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>My Portfolio</h1>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <h2>Welcome</h2>
+        <p>This is my portfolio project developed during my Coursera course.</p>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am learning front-end development and practicing HTML, CSS, and
+          JavaScript by building real projects.
+        </p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+          <h3>Project One</h3>
+          <p>Simple responsive website using HTML and CSS.</p>
+        </div>
+
+        <div class="project">
+          <h3>Project Two</h3>
+          <p>JavaScript-based interactive form.</p>
+        </div>
+
+        <div class="project">
+          <h3>Project Three</h3>
+          <p>Portfolio website with navigation and validation.</p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+          <li>HTML & Semantic Markup</li>
+          <li>CSS & Responsive Design</li>
+          <li>JavaScript Basics</li>
+          <li>Accessibility Awareness</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+
+        <form id="contact-form" novalidate>
+          <label>
+            Name
+            <input type="text" id="name" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" id="email" required />
+          </label>
+
+          <label>
+            Message
+            <textarea id="message" required></textarea>
+          </label>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2024 Coursera Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
